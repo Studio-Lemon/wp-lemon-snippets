@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.4.2](https://github.com/Studio-Lemon/wp-lemon-snippets/compare/1.4.1...1.4.2) (2026-12-13)
+
+
+### 🐛 Bug Fixes
+
+* **snippets:** update scope for Twig snippets from 'text.html.twig' to 'twig' ([f86c01e](https://github.com/Studio-Lemon/wp-lemon-snippets/commit/f86c01e366a8f5af75e3f32f7cb99f5930b279fa))
+
+
+### ⚙️ Miscellaneous Tasks
+
+* **deps:** override minimatch to a patched release ([cfde466](https://github.com/Studio-Lemon/wp-lemon-snippets/commit/cfde466e5d485157856f5caf07a34bf76e07cc56))
+* **deps:** update dev dependencies ([f61986e](https://github.com/Studio-Lemon/wp-lemon-snippets/commit/f61986e7af40377943b1ae0496e624530cc71543))
+* release with release-please ([0fa3071](https://github.com/Studio-Lemon/wp-lemon-snippets/commit/0fa30714b90b87238e35d5eee3dd357adcc6dbdf))
+* release with release-please ([eae3234](https://github.com/Studio-Lemon/wp-lemon-snippets/commit/eae323400f9a04939d30d640aa36c39d7353366f))
+* update version to 1.4.2 and add changelog entry for Twig snippet scope change ([bac90ef](https://github.com/Studio-Lemon/wp-lemon-snippets/commit/bac90ef476fbab216581946482f92dbc64bd6179))
+
 ## 1.4.1 - 12 May 2026
 
 ### 🐛 Bug Fixes
