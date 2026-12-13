@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.4.3](https://github.com/Studio-Lemon/wp-lemon-snippets/compare/1.4.2...1.4.3) (2026-12-13)
+
+
+### ⚙️ Miscellaneous Tasks
+
+* move to actions/checkout@v7, add Dependabot (C20, C21) ([ccd48d7](https://github.com/Studio-Lemon/wp-lemon-snippets/commit/ccd48d7d3c3cbbc0913afc8b164499bf8e474020))
+* move to actions/checkout@v7, add Dependabot (C20, C21) ([b05044c](https://github.com/Studio-Lemon/wp-lemon-snippets/commit/b05044c9fcb839f9a0222ada887f2e7bed22cbf0))
+* pin actions to commit SHAs (S12) ([f52f171](https://github.com/Studio-Lemon/wp-lemon-snippets/commit/f52f171ccaa47221904c9b60abf6a41bb30bfafd))
+* pin actions to commit SHAs (S12) ([0b3ebcf](https://github.com/Studio-Lemon/wp-lemon-snippets/commit/0b3ebcf358c16e817f7c9f154ad8bbcf49b78ddb))
+
 ## [1.4.2](https://github.com/Studio-Lemon/wp-lemon-snippets/compare/1.4.1...1.4.2) (2026-12-13)
 
 
