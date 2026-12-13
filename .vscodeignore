@@ -5,3 +5,5 @@
 vsc-extension-quickstart.md
 workspace.code-workspace
 changelog.md
+.release-please-manifest.json
+release-please-config.json
